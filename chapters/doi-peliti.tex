@@ -1696,7 +1696,10 @@ so
     1.
 \end{align}
 %
-\todo[inline]{I have no idea how the last eq. works, should be detailed more\dots}
+where we used the following result for the the mixed bivariate generating function for the Stirling numbers of the second kind \footnote{See Comtet L. 2012. Advanced Combinatorics: The Art of Finite and Infinite Expansions.}
+\begin{equation}
+    \sum_{n=0}^\infty \sum_{k=0}^n {n \brace k} \frac{z^n y^k}{n!} = {\rm exp}(y(e^z-1))~.
+\end{equation}
 
 If we go back to Dean's equation, we then we can calculate $s$ diagrammatically.
 In fact, it is easier to calculate $\ln s$, as this contains only connected diagrams, as $\ln \E{e^{t X}}$ is the \emph{cumulant generatig function} of $X$, so
